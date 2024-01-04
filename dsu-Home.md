@@ -376,7 +376,7 @@ Where:
 - <from date> = the date of the earliest entry group exported (if `export all`) or the earliest date of the entry group dates to be exported (if `export dates`).
 - <to date> = the date of the most resent entry group exported (if `export all`) or the most recent date of the entry group dates to be exported (if `export dates`).
 -
-#### For example
+#### Examples
 
 The following command, when run on December 25, 2023, at 20:15:46...
 
@@ -401,7 +401,7 @@ If you want to import a previously expoeted `csv` file, you can import `dsu` ent
 
 **NOTE:** Each `import` command will prompt you to confirm the import. If confirmed, `dsu` will import the entry group entry data from the `csv` file into `dsu`.
 
-#### For example
+#### Examples
 
 #### Importing all entries from a `csv` file
 You can import _all_ entry group entries from a `csv` file.
