@@ -18,7 +18,7 @@ After installation (`gem install dsu`), the first thing you may want to do is ru
 
 `$ dsu` or `$ dsu help`
 
-<img width="831" alt="image" src="https://github.com/gangelo/dsu/assets/346917/2fd9d625-0591-4e53-b27b-55e9ba97eb71">
+<img width="830" alt="image" src="https://github.com/gangelo/dsu/assets/346917/310a7aed-3ba2-4804-bfea-2483f2dd935e">
 
 # Display command help
 
@@ -28,7 +28,7 @@ Typing `dsu help <COMMAND>` where COMMAND is the name of any `dsu` command, will
 dsu help edit
 ```
 
-<img width="545" alt="image" src="https://github.com/gangelo/dsu/assets/346917/ad1e9c6a-560f-4c50-8dff-7b747d6f9dc5">
+<img width="542" alt="image" src="https://github.com/gangelo/dsu/assets/346917/0e374e1e-2baf-4184-9296-f0f669bc880f">
 
 # Displaying subcommand help
 
@@ -38,4 +38,5 @@ Typing `dsu <COMMAND> help <SUBCOMMAND>` where SUBCOMMAND is the name of any COM
 dsu edit help date
 ```
 
-<img width="1213" alt="image" src="https://github.com/gangelo/dsu/assets/346917/5f5da133-2c13-46d6-a737-70e63aed19d8">
+<img width="1219" alt="image" src="https://github.com/gangelo/dsu/assets/346917/583759fe-b348-4740-a9f0-0755fddceee5">
+
