@@ -23,7 +23,7 @@ dsu help edit
 
 <img width="545" alt="image" src="https://github.com/gangelo/dsu/assets/346917/ad1e9c6a-560f-4c50-8dff-7b747d6f9dc5">
 
-# Displaying command subcommand help
+# Displaying subcommand help
 
 Typing `dsu <COMMAND> help <SUBCOMMAND>` where SUBCOMMAND is the name of any COMMAND SUBCOMMAND, will display the help for that command's subcommand. For example:
 
