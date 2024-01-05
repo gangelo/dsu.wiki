@@ -1,4 +1,11 @@
-# Welcome to the `dsu` wiki.
+
+# What is `dsu`?
+
+`dsu` is a [ruby gem](https://rubygems.org/gems/dsu) that enables anyone practicing [Agile methodology](https://www.agilealliance.org/agile101/) to record, keep track of and manage their [daily standup (DSU)](https://www.agilealliance.org/glossary/daily-meeting/) activities.
+
+- `dsu` is a simple (but powerful) command-line tool for users who _love_ to work within the terminal.
+- `dsu` stores all of its data _locally_, in .json files.
+- `dsu` uses _no_ network connections whatsoever.
 
 # Install
 ```shell
