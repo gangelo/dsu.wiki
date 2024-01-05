@@ -7,7 +7,7 @@
 - `dsu` stores all of its data _locally_, in .json files.
 - `dsu` uses _no_ network connections whatsoever.
 
-# Install
+# Installing `dsu`
 ```shell
 gem install dsu
 ```
