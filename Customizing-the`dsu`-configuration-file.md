@@ -52,4 +52,4 @@ Applicable to `dsu` commands that display DSU date lists (e.g. `dsu list` comman
 Default: `false`
 
 ## theme_name
-Valid values are any theme names available as a result of running `dsu theme list`. For example: "cherry", default", "lemon", "matrix" and "whiteout".
+Valid values are any theme names available as a result of running `dsu theme list`. For example: "cherry", "default", "lemon", "matrix" and "whiteout", etc.
