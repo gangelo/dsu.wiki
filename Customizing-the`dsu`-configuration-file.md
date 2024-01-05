@@ -6,7 +6,7 @@ To customize the `dsu` configuration file, you may follow the instructions outli
 
 ```shell
 $ dsu config info
-##=>
+#=>
 Dsu v2.4.0
 
 Configuration file contents (/Users/<whoami>/dsu/.dsu)
