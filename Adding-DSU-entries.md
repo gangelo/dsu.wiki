@@ -40,4 +40,4 @@ Both of the below examples will accomplish the same thing, assuming the current 
 
 `dsu a -d 12/31 "Attend New Years Coffee Meet & Greet"`
 
-See the [Dates](##dates) section for more information on acceptable DATE formats used by `dsu`.
+See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
