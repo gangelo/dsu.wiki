@@ -1,4 +1,3 @@
-# Adding DSU Entries
 The next thing you may want to do is `add` some DSU activities (entries) for a particular day:
 
 `$ dsu add [OPTIONS] DESCRIPTION`
@@ -9,28 +8,28 @@ Adding DSU entry using this command will _add_ the DSU entry for the given day o
 
 **NOTE:** You cannot add duplicate entries for the same day; that is, entry DESCRIPTIONS need to be unique within an entry group for the given day.
 
-## Today
+# Today
 If you need to add a DSU entry for the current day (today), you can use the `-n`|`--today` option. Today (`-n`) is the default; therefore, the `-n` flag is optional if you want to add a DSU entry for the _current day_ (today). For example, the below commands will both accomplish the same thing:
 
 `$ dsu add [-n|--today] "Pair with John on ticket IN-12345"`
 
 `$ dsu a "Pair with John on ticket IN-12345"`
 
-## Yesterday
+# Yesterday
 If for some reason you need to add a DSU entry for yesterday, you can use the `-y`| `--yesterday` option. Both of the below commands accomplish the same thing:
 
 `$ dsu add --yesterday "Pick up ticket IN-12345"`
 
 `$ dsu a -y "Pick up ticket IN-12345"`
 
-## Tomorrow
+# Tomorrow
 If you need to add a DSU entry for tomorrow, you can use the `-t`|`--tomorrow` option:
 
 `$ dsu add --tomorrow "Pick up ticket IN-12345"`
 
 `$ dsu a -t "Pick up ticket IN-12345"`
 
-## Miscellaneous Date
+# Miscellaneous Date
 
 Both of the below examples will accomplish the same thing, assuming the current year is 2023; the current year is assumed when omitted:
 
