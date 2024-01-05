@@ -5,10 +5,10 @@
 gem install dsu
 ```
 
-# Help
+# Displaying help
 
-After installation (`gem install dsu`), the first thing you may want to do is run the `dsu` help:
-# Displaying Help
+After installation (`gem install dsu`), the first thing you may want to do is run the `dsu` help.
+
 `$ dsu` or `$ dsu help`
 ```shell
 #=>
