@@ -10,35 +10,25 @@ gem install dsu
 After installation (`gem install dsu`), the first thing you may want to do is run the `dsu` help.
 
 `$ dsu` or `$ dsu help`
-```shell
-#=>
-Commands:
-  dsu add|a [OPTIONS] DESCRIPTION  # Adds a DSU entry...
-  dsu browse|b SUBCOMMAND          # Browse DSU entries...
-  dsu config|c SUBCOMMAND          # Manage configuration...
-  dsu delete|d SUBCOMMAND          # Delete DSU entries...
-  dsu edit|e SUBCOMMAND            # Edit DSU entries...
-  dsu export|x SUBCOMMAND          # Export DSU entries...
-  dsu help [COMMAND]               # Describe available...
-  dsu import|m SUBCOMMAND          # Imports DSU entries...
-  dsu info|i                       # Displays information...
-  dsu list|l SUBCOMMAND            # Displays DSU entries...
-  dsu theme|t SUBCOMMAND           # Manage DSU themes...
-  dsu version|-v|v                 # Displays this gem version
 
-Options:
-  [--debug], [--no-debug]
-```
+<img width="831" alt="image" src="https://github.com/gangelo/dsu/assets/346917/2fd9d625-0591-4e53-b27b-55e9ba97eb71">
 
-Typing `dsu <COMMAND>` where COMMAND is the name of any `dsu` command, will display the help for that command. For example:
+# Display command help
+
+Typing `dsu help <COMMAND>` where COMMAND is the name of any `dsu` command, will display the help for that command. For example:
 
 ```
-dsu edit
+dsu help edit
 ```
 
+<img width="545" alt="image" src="https://github.com/gangelo/dsu/assets/346917/ad1e9c6a-560f-4c50-8dff-7b747d6f9dc5">
 
-Typing `dsu <COMMAND> <SUBCOMMAND>` where SUBCOMMAND is the name of any COMMAND SUBCOMMAND, will display the help for that command's subcommand. For example:
+# Displaying command subcommand help
+
+Typing `dsu <COMMAND> help <SUBCOMMAND>` where SUBCOMMAND is the name of any COMMAND SUBCOMMAND, will display the help for that command's subcommand. For example:
 
 ```
 dsu edit help date
 ```
+
+<img width="1213" alt="image" src="https://github.com/gangelo/dsu/assets/346917/5f5da133-2c13-46d6-a737-70e63aed19d8">
