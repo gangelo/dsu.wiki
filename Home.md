@@ -29,3 +29,16 @@ Commands:
 Options:
   [--debug], [--no-debug]
 ```
+
+Typing `dsu <COMMAND>` where COMMAND is the name of any `dsu` command, will display the help for that command. For example:
+
+```
+dsu edit
+```
+
+
+Typing `dsu <COMMAND> <SUBCOMMAND>` where SUBCOMMAND is the name of any COMMAND SUBCOMMAND, will display the help for that command's subcommand. For example:
+
+```
+dsu edit help date
+```
