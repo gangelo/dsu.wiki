@@ -1,10 +1,10 @@
-The next thing you may want to do is `add` some DSU activities (entries) for a particular day:
+You'll want to `add` some DSU activities (entries) for a particular day:
 
 `$ dsu add [OPTIONS] DESCRIPTION`
 
 `$ dsu a [OPTIONS] DESCRIPTION`
 
-Adding DSU entry using this command will _add_ the DSU entry for the given day or date, and then _display_ the DSU entries for that day or date.
+Adding DSU entry using this command will _add_ the DSU entry for the given day or date, and then _display_ the DSU entries for that day or date. If no OPTION is provided, the DSU entry will be be added to the current date.
 
 **NOTE:** You cannot add duplicate entries for the same day; that is, entry DESCRIPTIONS need to be unique within an entry group for the given day.
 
