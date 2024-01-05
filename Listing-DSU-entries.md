@@ -1,4 +1,3 @@
-# Displaying DSU Entries
 You can display DSU entries for a particular day or date using any of the following commands. When displaying DSU entries for a particular day or date, `dsu` will display the DSU entries for the given day or date, as well as the DSU entries for the _previous_ day, relative to the given day or date. If the given day or date falls on a weekend or Monday, `dsu` will display any entries for the preceeding weekend _and_ Friday; this is so that you can share any activities that occurred over the weekend (if anything) as well as any activities for the previous Friday:
 
 - `$ dsu list today`
@@ -17,7 +16,7 @@ See the [Mnemonics](##mnemonics) section for more information on acceptable MNEM
 
 **IMPORTANT:** In some cases the behavior _relative date mnemonics_ (RDMs, see the [Mnemonics](##mnemonics) section for more information about RDMs) have on some commands are context dependent; in such cases the behavior will be noted in the help appropriate to the command, for example see the following `dsu` command help: `dsu list help date` and `dsu list help dates`.
 
-## Examples
+# Examples
 The following displays the entries for "Today", where `Time.now == '2023-05-06 08:54:57.6861 -0400'`
 
 `$ dsu list today`
@@ -50,32 +49,32 @@ Tuesday, (Yesterday) 2023-07-04
 ```
 **NOTE:** If `DATE` (`date`|`d`) falls on a weekend or Monday, `dsu` will display any entries for the preceeding weekend _and_ Friday.
 
-## Listing Date Ranges
+# Listing Date Ranges
 For more information, see the [Mnemonics](##mnemonics) section for more information on acceptable MNEMONIC rules and formats used by `dsu`.
 
 **NOTE:** Output omitted for brevity...
 
-### Display the DSU entries for the last 3 days
+## Display the DSU entries for the last 3 days
 `$ dsu list dates --from yesterday --to -2`
 
 `$ dsu l dd -f y -t -2`
 
-### Display the DSU entries for 1/1 to 1/4 for the current year
+## Display the DSU entries for 1/1 to 1/4 for the current year
 `$ dsu list dates --from 1/1 --to +3`
 
 `$ dsu l dd -f 1/1 -t +3`
 
-### Display the DSU entries for 1/2 to 1/5
+## Display the DSU entries for 1/2 to 1/5
 `$ dsu list dates --from 1/5 --to -3`
 
 `$ dsu l dd -f 1/5 -t -3`
 
-### Display the DSU entries for the last week
+## Display the DSU entries for the last week
 `$ dsu list dates --from today --to -6`
 
 `$ dsu l dd -f n -t -6`
 
-### Display the DSU entries back 1 week from yesterday's date
+## Display the DSU entries back 1 week from yesterday's date
 `$ dsu list dates --from -7 --to +6`
 
 `$ dsu l dd -f -7 -t +6`
