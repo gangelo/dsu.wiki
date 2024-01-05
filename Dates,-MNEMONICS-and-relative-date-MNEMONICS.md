@@ -1,10 +1,10 @@
-## Dates
+# Dates
 
 These notes apply to anywhere DATE is used...
 
 DATE may be any date string that can be parsed using `Time.parse`. Consequently, you may omit the year if the date you want to display is the current year (e.g. <month>/<day>, or 1/31). For example: `require 'time'; Time.parse('2023/01/02'); Time.parse('1/2/2023'); Time.parse('1/2') ## etc.`
 
-## Mnemonics
+# MNEMONIC and relative date MNEMONICS
 
 These notes apply to anywhere MNEMONIC is used...
 
