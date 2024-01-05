@@ -24,7 +24,7 @@ The following will edit your DSU entry group entries for "Today", where `Time.no
 `$ dsu e n`
 
 ```shell
-##=> In your editor, you will see...
+#=> In your editor, you will see...
 ################################################################################
 ## Editing DSU Entries for Tuesday, (Today) 2023-05-23 EDT
 ################################################################################
@@ -71,7 +71,7 @@ For example...
 Add me to this entry group.
 ```
 
-**NOTE:** Any entry that starts with a `##` in the first character position will be ignored.*
+**NOTE:** Any entry that starts with a `#` in the first character position will be ignored.*
 
 ## Delete an Entry
 
