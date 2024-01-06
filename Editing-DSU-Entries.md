@@ -7,21 +7,25 @@ If no entries exist for the DSU date, the editor will open and allow you to add 
 **NOTE:** See the "[Customizing the `dsu` Configuration File](##customizing-the-dsu-configuration-file)" section to configure `dsu` to use the editor of your choice and other configuration options to make editing more convenient.
 
 - `$ dsu edit today`
-- `$ dsu e n` ## Equivalent to the above, only using shortcuts
+- `$ dsu e n` # Equivalent to the above, only using shortcuts
 - `$ dsu edit tomorrow`
-- `$ dsu e t` ## Equivalent to the above, only using shortcuts
+- `$ dsu e t` # Equivalent to the above, only using shortcuts
 - `$ dsu edit yesterday`
-- `$ dsu e y` ## Equivalent to the above, only using shortcuts
+- `$ dsu e y` # Equivalent to the above, only using shortcuts
 - `$ dsu edit date DATE`
-- `$ dsu e d DATE` ## Equivalent to the above, only using shortcuts
+- `$ dsu e d DATE` # Equivalent to the above, only using shortcuts
 
 # Examples
 
 The following will edit your DSU entry group entries for "Today", where `Time.now == '2023-05-09 12:13:45.8273 -0400'`. Simply follow the directions in the editor file, then save and close your editor to apply the changes:
 
-`$ dsu edit today`
+```
+dsu edit today
+```
 
-`$ dsu e n`
+```
+dsu e n # Equivalent to the above, only using shortcuts
+```
 
 ```shell
 #=> In your editor, you will see...
