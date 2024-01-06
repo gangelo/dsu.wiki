@@ -7,7 +7,7 @@ Your `dsu` configuration file will be in your respective operating system's _hom
 
 You may edit the `dsu` configuration file to meet your needs. However, you should _only_ customize the configuration file of an official `dsu` release (e.g. `n.n.n`, _not_ `n.n.n.alpha.n`).
 
-# Configuration file settings
+# Configuration file options
 
 Running the following command in your terminal will display the `dsu` configuration file options and settings...
  
@@ -41,4 +41,4 @@ Applicable to `dsu` commands that display DSU date lists (e.g. `dsu list` comman
 Default: `false`
 
 ## theme_name
-Valid values are any theme names available as a result of running `dsu theme list`. For example: "cherry", "default", "lemon", "matrix" and "whiteout", etc.
+Valid values are any valid theme name listed as a result of running `dsu theme list`.
