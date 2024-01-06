@@ -4,7 +4,7 @@ If no entries exist for the DSU date, the editor will open and allow you to add 
 
 **NOTE:** duplicate entries are not allowed; that is, the entry DESCRIPTION must be unique within an entry group. Non-unique entries will not be added to the entry group. The same holds true for entries whose DESCRIPTION that do not pass validation (between 2 and 256 characters (inclusive) in length).
 
-**NOTE:** See the "[Customizing the `dsu` Configuration File](##customizing-the-dsu-configuration-file)" section to configure `dsu` to use the editor of your choice and other configuration options to make editing more convenient.
+**NOTE:** See the "[Customizing the dsu configuration file](customizing-the-dsu-configuration-file)" section to configure `dsu` to use the editor of your choice and other configuration options to make editing more convenient.
 
 - `$ dsu edit today`
 - `$ dsu e n` # Equivalent to the above, only using shortcuts
