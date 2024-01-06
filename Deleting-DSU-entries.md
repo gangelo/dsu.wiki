@@ -13,11 +13,6 @@ You can delete DSU entry groups; this will delete *all* the entries for the part
 
 **NOTE:** Before any of the above `dsu` commands are executed, `dsu` will prompt you to confirm the delete; you can continue ('y') or cancel ('N').
 
-See the [Dates](#dates) section for more information on acceptable DATE formats used by `dsu`.
-See the [Mnemonics](#mnemonics) section for more information on acceptable MNEMONIC rules and formats used by `dsu`.
-
-**IMPORTANT:** In some cases the behavior that _relative date mnemonics_ (RDMs, see the [Mnemonics](#mnemonics) section for more information about RDMs) have on some commands are context dependent; in such cases the behavior will be noted in the help appropriate to the command, for example see the following `dsu` command help: `dsu delete help date` and `dsu delete help dates`.
-
 # Examples
 The following example deletes the entry group and *all* entries for today's date.
 
@@ -97,3 +92,7 @@ dsu d dd -f n -t -6 # Equivalent to the above, only using shortcuts
 Are you sure you want to delete all the entries for 2023-12-11 thru 2023-12-17 (7 entry groups)? [y/N]> y
 Deleted 7 entry group(s).
 ```
+
+# More info on Dates, MNEMONICS and relative date MNEMONICS
+
+See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
