@@ -1,23 +1,19 @@
-You may customize the `dsu` configuration file to suit your needs. 
-
-However, it is _only_ recommended that you customize the `dsu` configuration file if you are working with an official release (e.g. `n.n.n`, _not_ `n.n.n.alpha.n`).
-
 # Locating the `dsu` configuration file
-
-Running the following command in your terminal will display the `dsu` configuration file settings and the location of the configuration file...
- 
-```
-dsu config info
-```
 
 Your `dsu` configuration file will be in your respective operating system's _home_ folder: 
 - `macOS`: `/Users/<username>/.dsu)`
 - `Linux`: `/home/<username>/.dsu` 
 - `Windows`: `C:\Users\<username>\.dsu`
 
-Taking note of the configuration file path above, you may then edit this file using your favorite editor.
+You may edit the `dsu` configuration file to meet your needs. However, you should _only_ customize the configuration file of an official `dsu` release (e.g. `n.n.n`, _not_ `n.n.n.alpha.n`).
 
-# Configuration File Options
+# Configuration file settings
+
+Running the following command in your terminal will display the `dsu` configuration file options and settings...
+ 
+```
+dsu config info
+```
 
 ## version
 _DO NOT_ edit this value. This value coincides with the `dsu` migration version and should not be edited.
