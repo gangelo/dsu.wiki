@@ -12,8 +12,9 @@ You may edit the `dsu` configuration file to meet your needs. However, you shoul
 Running the following command in your terminal will display the `dsu` configuration file options and settings...
  
 ```
-dsu config info
+dsu config info #=>
 ```
+<img width="362" alt="image" src="https://github.com/gangelo/dsu/assets/346917/a047be37-3762-4b47-8bed-ace7446c67a6">
 
 ## version
 _DO NOT_ edit this value. This value coincides with the `dsu` migration version and should not be edited.
