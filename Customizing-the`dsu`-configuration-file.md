@@ -1,26 +1,19 @@
-To customize the `dsu` configuration file, you may follow the instructions outlined here. It is only recommended that you customize the `dsu` configuration file *only* if you are working with an official release (`n.n.n.n`).
+You may customize the `dsu` configuration file to suit your needs. 
 
-**NOTE:** It is **not** recommended that you get too attached to the `dsu` configuration options when this gem is in **pre-release** (e.g. `n.n.n.alpha.n`, `n.n.n.beta.n`, etc.). This is because changes to the configuration file options, of course, could change. With an official release (`n.n.n.n`), edit all you want!
+However, it is _only_ recommended that you customize the `dsu` configuration file if you are working with an official release (e.g. `n.n.n`, _not_ `n.n.n.alpha.n`).
 
-# Locate the `dsu` configuration file in your home folder
+# Locating the `dsu` configuration file
 
-```shell
-$ dsu config info
-#=>
-Dsu v2.4.0
-
-Configuration file contents (/Users/<whoami>/dsu/.dsu)
- 1.  version: '20230613121411'
- 2.  editor: 'nano'
- 3.  entries_display_order: 'desc'
- 4.  carry_over_entries_to_today: 'false'
- 5.  include_all: 'false'
- 6.  theme_name: 'default'
-___________________________________
-Theme: default
+Running the following command in your terminal will display the `dsu` configuration file settings and the location of the configuration file...
+ 
+```
+dsu config info
 ```
 
-Where `<whoami>` would be your username (`$ whoami` on nix systems)
+Your `dsu` configuration file will be in your respective operating system's _home_ folder: 
+- `macOS`: `/Users/<username>/.dsu)`
+- `Linux`: `/home/<username>/.dsu` 
+- `Windows`: `C:\Users\<username>\.dsu`
 
 Taking note of the configuration file path above, you may then edit this file using your favorite editor.
 
