@@ -20,6 +20,8 @@ The following command, when run on December 25, 2023, at 20:15:46...
 
 `dsu export dates -f 1/1/1999 -t 12/23/2023`
 
+`dsu x dd -f 1/1/1999 -t 12/23/2023 # Equivalent to the above, only using shortcuts`
+
 ...will export `dsu` entries for all Entry Groups that fall between the dates of January 1st, 1999 through December 23rd 2023 in the time zone it was executed, and write them to the following file:
 
 `/var/folders/yv/5n77gtzn7z33ytwgr9mlbbrhf5rws6/T/dsu-20231225201546-1999-01-01-thru-2023-12-23.csv`
