@@ -6,7 +6,7 @@ Adding DSU entry using this command will _add_ the DSU entry for the given day o
 
 If no OPTIONS are provided, the DSU entry will be be added to the current date.
 
-**NOTE:** Duplicate entries are not allowed for the same Entry Group (i.e. within the same date); that is, entry DESCRIPTIONS need to be unique within an entry group.
+Duplicate entries are not allowed for the same Entry Group (i.e. within the same date); that is, entry DESCRIPTIONS need to be unique within an entry group.
 
 # Today
 Adding a DSU entry for the current day (today), you can use the `-n`|`--today` option. Today (`-n`) is the default; therefore, the `-n` flag is optional if you want to add a DSU entry for the _current day_ (today).
