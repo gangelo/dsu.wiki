@@ -7,7 +7,7 @@ If you want to import a previously exported `csv` file, you can import `dsu` ent
 - `dsu import dates OPTIONS`
 - `dsu m dd OPTIONS` # Equivalent to the above, only using shortcuts
 
-**NOTE:** Each `import` command will prompt you to confirm the import. If confirmed, `dsu` will import the entry group entry data from the `csv` file into `dsu`.
+The `import` command will prompt you to confirm the import. If confirmed, `dsu` will import the entry group entry data from the `csv` file into `dsu`.
 
 # Examples
 
