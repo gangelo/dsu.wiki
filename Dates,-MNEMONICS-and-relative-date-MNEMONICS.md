@@ -4,7 +4,7 @@ These notes apply to anywhere DATE may be used.
 
 DATE may be any date string that can be parsed using the Ruby language [Time.parse](https://docs.ruby-lang.org/en/3.2/Time.html#method-c-parse) class method. Consequently, you may omit the year if the date you want to display is the current year (e.g. \<month\>/\<day\>, or 1/31). For example: `require 'time'; Time.parse('2023/01/02'); Time.parse('1/2/2023'); Time.parse('1/2') # etc.`
 
-## Example
+## Examples
 ```
 dsu l dd -f 11/01/2023 -t 11/15/2023
 ```
@@ -17,7 +17,7 @@ A *mnemonic* may be any of the following: `n|today|t|tomorrow|y|yesterday`.
 
 Where `n`, `t`, `y` are aliases for `today`, `tomorrow`, and `yesterday`, respectively.
 
-## Example
+## Examples
 ```
 dsu list dates -f yesterday -t today
 ```
@@ -32,7 +32,7 @@ Where `+n`, `-n` are _relative date mnemonics_ (RDMs). Generally speaking, RDMs 
 
 NOTE: The behavior that RDMs have on some commands are context dependent; in such cases the behavior will be noted in the help appropriate to the command, for example see the following `dsu` command help: `dsu list help date` and `dsu list help dates` for examples.
 
-## Example
+## Examples
 ```
 dsu list dates -f today -t -6
 ```
