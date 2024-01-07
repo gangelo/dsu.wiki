@@ -2,14 +2,14 @@ You can edit DSU entry groups by date. `dsu` will allow you to edit a DSU entry 
 
 If no entries exist for the DSU date, the editor will open and allow you to add entries for that date. If you have the `:carry_over_entries_to_today` configuration option setting set to `true`, entries from the last DSU date will be copied into the editor for your convenience. Understand that duplicate entries are not allowed; that is, the entry DESCRIPTION must be unique within an entry group (date), so non-unique entries will not be saved. The same holds true for entries that do not pass validation (DESCRIPTION must be between 2 and 256 characters (inclusive) in length).
 
-- `$ dsu edit today`
-- `$ dsu e n` # Equivalent to the above, only using shortcuts
-- `$ dsu edit tomorrow`
-- `$ dsu e t` # Equivalent to the above, only using shortcuts
-- `$ dsu edit yesterday`
-- `$ dsu e y` # Equivalent to the above, only using shortcuts
-- `$ dsu edit date DATE`
-- `$ dsu e d DATE` # Equivalent to the above, only using shortcuts
+- `dsu edit today`
+- `dsu e n` # Equivalent to the above, only using shortcuts
+- `dsu edit tomorrow`
+- `dsu e t` # Equivalent to the above, only using shortcuts
+- `dsu edit yesterday`
+- `dsu e y` # Equivalent to the above, only using shortcuts
+- `dsu edit date DATE`
+- `dsu e d DATE` # Equivalent to the above, only using shortcuts
 
 # Examples
 
