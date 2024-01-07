@@ -29,7 +29,7 @@ The following displays the entries for September 11, 2023 (which happens to be a
 
 `dsu list date 11/9/2023`
 
-`dsu list d 2023/9/11`
+`dsu l d 2023/9/11 # Equivalent to the above, only using shortcuts`
 
 `dsu l d 9/11` # When omitting YYYY, MM/DD is assumed
 
@@ -43,31 +43,31 @@ See [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative
 
 `dsu list dates --from yesterday --to -2`
 
-`dsu l dd -f y -t -2`
+`dsu l dd -f y -t -2 # Equivalent to the above, only using shortcuts`
 
 ### Display from 1/1 to 1/4 of the current year
 
 `dsu list dates --from 1/1 --to +3`
 
-`dsu l dd -f 1/1 -t +3`
+`dsu l dd -f 1/1 -t +3 # Equivalent to the above, only using shortcuts`
 
 ### Display from 1/2 to 1/5 of the current year
 
 `dsu list dates --from 1/5 --to -3`
 
-`dsu l dd -f 1/5 -t -3`
+`dsu l dd -f 1/5 -t -3 # Equivalent to the above, only using shortcuts`
 
 ### Display back 1 week of entries starting from today
  
 `dsu list dates --from today --to -6`
 
-`dsu l dd -f n -t -6`
+`dsu l dd -f n -t -6 # Equivalent to the above, only using shortcuts`
 
 ### Display back 1 week from yesterday's date
 
 `dsu list dates --from -7 --to +6`
 
-`dsu l dd -f -7 -t +6`
+`dsu l dd -f -7 -t +6 # Equivalent to the above, only using shortcuts`
 
 **The above example is silly,** but it illustrates the fact that you can use relative mnemonics for both `--from` and `--to` options. While you *can* use relative mnemonics for both the `--from` and `--to` options, there is usually a more intuitive way; for example:
 
@@ -75,7 +75,7 @@ This can be accomplished MUCH easier by using the `yesterday` mnemonic. This wil
 
 `dsu list dates --from yesterday --to -6`
 
-`dsu l dd -f y -t -6`
+`dsu l dd -f y -t -6 # Equivalent to the above, only using shortcuts`
 
 # More info on Dates, MNEMONICS and relative date MNEMONICS
 
