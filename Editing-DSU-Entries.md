@@ -13,7 +13,9 @@ If no entries exist for the DSU date, the editor will open and allow you to add 
 
 # Examples
 
-The following will edit your DSU entry group entries for "Today", where `Time.now == '2023-05-09 12:13:45.8273 -0400'`. Simply follow the directions in the editor file, then save and close your editor to apply the changes:
+The following will edit your DSU entry group entries for "Today", where `Time.now == '2023-05-09 12:13:45.8273 -0400'`. Simply follow the directions in the editor file, then save and close your editor to apply the changes.
+
+Any editor line that starts with a `#` in the first character position will be considered a comment and ignored (not saved). Any editor line that _does not_ start with a `#` in the first character position will be considered an entry and saved.
 
 ```
 dsu edit today
@@ -23,79 +25,20 @@ dsu edit today
 dsu e n # Equivalent to the above, only using shortcuts
 ```
 
-```shell
-#=> In your editor, you will see...
-################################################################################
-## Editing DSU Entries for Tuesday, (Today) 2023-05-23 EDT
-################################################################################
-
-################################################################################
-## DSU ENTRIES
-################################################################################
-
-Interactive planning meeting 11:00AM.
-Pair with Chad on ticket 31211.
-Investigate spike ticket 31255.
-Review Kelsey's PR ticket 30721.
-
-################################################################################
-## INSTRUCTIONS
-################################################################################
-##    ADD a DSU entry: type an ENTRY DESCRIPTION on a new line.
-##   EDIT a DSU entry: change the existing ENTRY DESCRIPTION.
-## DELETE a DSU entry: delete the ENTRY DESCRIPTION.
-##  NOTE: deleting all of the ENTRY DESCRIPTIONs will delete the entry group file;
-##        this is preferable if this is what you want to do :)
-## REORDER a DSU entry: reorder the ENTRY DESCRIPTIONs in order preference.
-##
-## *** When you are done, save and close your editor ***
-################################################################################
-```
+<img width="835" alt="image" src="https://github.com/gangelo/dsu/assets/346917/c65f49a2-b12d-4672-8a84-d4591a4556d4">
 
 ## Edit an Entry
 
-Simply change the entry descripton text.
-
-For example...
-```
-from: Interative planning meeting 11:00AM.
-  to: Interative planning meeting 12:00AM.
-```
+To edit an existing entry, simply change the entry description text in your editor and save.
 
 ## Add an Entry
 
-Simply type a new entry on a separate line.
-
-For example...
-```
-Add me to this entry group.
-```
-
-**NOTE:** Any entry that starts with a `#` in the first character position will be ignored.*
+To add a new entry, simply type a new entry on a separate line in your editor and save.
 
 ## Delete an Entry
 
-Simply delete the entry.
-
-For example...
-```
-## Delete this entry from the editor file
-from: Interative planning meeting 11:00AM.
-  to: <deleted>
-```
+To delete an existing entry, simply delete the entry in your editor and save.
 
 ## Reorder Entries
 
-Simply reorder the entries in the editor.
-
-For example...
-```
-from: Interative planning meeting 11:00AM.
-      Pair with Chad on ticket 31211.
-      Investigate spike ticket 31255.
-      Review Kelsey's PR ticket 30721.
-  to: Review Kelsey's PR ticket 30721.
-      Investigate spike ticket 31255.
-      Pair with Chad on ticket 31211.
-      Interactive planning meeting 11:00AM.
-```
+To reorder entries, simply reorder the entries in your editor and save.
