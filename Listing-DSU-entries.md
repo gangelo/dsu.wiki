@@ -1,90 +1,82 @@
-You can display DSU entries for a particular day or date using any of the following commands. When displaying DSU entries for a particular day or date, `dsu` will display the DSU entries for the given day or date, as well as the DSU entries for the _previous_ day, relative to the given day or date. If the given day or date falls on a weekend or Monday, `dsu` will display any entries for the preceeding weekend _and_ Friday; this is so that you can share any activities that occurred over the weekend (if anything) as well as any activities for the previous Friday:
+You can list DSU entries for a particular day or date using any of the following commands. When displaying DSU entries for a particular day or date, `dsu` will display the DSU entries for the given day or date, as well as the DSU entries for the _previous_ day, relative to the given day or date. If the given day or date falls on a weekend or Monday, `dsu` will display any entries for the preceding weekend _and_ Friday; this is so that you can share any activities that occurred over the weekend (if anything) as well as any activities for the previous Friday.
 
-- `$ dsu list today`
-- `$ dsu l n` ## Equivalent to the above, only using shortcuts
-- `$ dsu list tomorrow`
-- `$ dsu l t` ## Equivalent to the above, only using shortcuts
-- `$ dsu list yesterday`
-- `$ dsu l y` ## Equivalent to the above, only using shortcuts
-- `$ dsu list date DATE|MNEMONIC`
-- `$ dsu l d DATE|MNEMONIC` ## Equivalent to the above, only using shortcuts
-- `$ dsu list dates OPTIONS`
-- `$ dsu l dd OPTIONS` ## Equivalent to the above, only using shortcuts
-
-See the [Dates](##dates) section for more information on acceptable DATE formats used by `dsu`.
-See the [Mnemonics](##mnemonics) section for more information on acceptable MNEMONIC rules and formats used by `dsu`.
-
-**IMPORTANT:** In some cases the behavior _relative date mnemonics_ (RDMs, see the [Mnemonics](##mnemonics) section for more information about RDMs) have on some commands are context dependent; in such cases the behavior will be noted in the help appropriate to the command, for example see the following `dsu` command help: `dsu list help date` and `dsu list help dates`.
+- `dsu list today`
+- `dsu l n` # Equivalent to the above, only using shortcuts
+- `dsu list tomorrow`
+- `dsu l t` # Equivalent to the above, only using shortcuts
+- `dsu list yesterday`
+- `dsu l y` # Equivalent to the above, only using shortcuts
+- `dsu list date DATE|MNEMONIC`
+- `dsu l d DATE|MNEMONIC` # Equivalent to the above, only using shortcuts
+- `dsu list dates OPTIONS`
+- `dsu l dd OPTIONS` # Equivalent to the above, only using shortcuts
 
 # Examples
+
+## Listing today
+
 The following displays the entries for "Today", where `Time.now == '2023-05-06 08:54:57.6861 -0400'`
 
-`$ dsu list today`
+`dsu list today`
 
-`$ dsu l t`
-```shell
-##=>
-Saturday, (Today) 2023-05-06
-  1. Blocked for locally failing test IN-12345
+`dsu l t # Equivalent to the above, only using shortcuts`
 
-Friday, (Yesterday) 2023-05-05
-  1. Pick up ticket IN-12345
-  2. Attend new hire meet & greet
-```
+<img width="933" alt="image" src="https://github.com/gangelo/dsu/assets/346917/4f4264d6-61d9-4006-9d83-11149c001207">
 
-`$ dsu list date 5/7/2023`
+## Listing a date
 
-`$ dsu list d 2023/7/5`
+The following displays the entries for September 11, 2023 (which happens to be a Monday).
 
-`$ dsu l d 7/5` ## When omitting YYYY, MM/DD is assumed
+`dsu list date 11/9/2023`
 
-```shell
-##=>
-Wednesday, (Today) 2023-07-05
-  1. Blocked for locally failing test IN-12345
+`dsu list d 2023/9/11`
 
-Tuesday, (Yesterday) 2023-07-04
-  1. Pick up ticket IN-12345
-  2. Attend new hire meet & greet
-```
-**NOTE:** If `DATE` (`date`|`d`) falls on a weekend or Monday, `dsu` will display any entries for the preceeding weekend _and_ Friday.
+`dsu l d 9/11` # When omitting YYYY, MM/DD is assumed
 
-# Listing Date Ranges
-For more information, see the [Mnemonics](##mnemonics) section for more information on acceptable MNEMONIC rules and formats used by `dsu`.
+<img width="929" alt="image" src="https://github.com/gangelo/dsu/assets/346917/9e0d1c6f-7d36-4327-b949-0e3588e04bf6">
 
-**NOTE:** Output omitted for brevity...
+## Listing a date range
 
-## Display the DSU entries for the last 3 days
-`$ dsu list dates --from yesterday --to -2`
+See [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) for more information.
 
-`$ dsu l dd -f y -t -2`
+### Display the last 3 days
 
-## Display the DSU entries for 1/1 to 1/4 for the current year
-`$ dsu list dates --from 1/1 --to +3`
+`dsu list dates --from yesterday --to -2`
 
-`$ dsu l dd -f 1/1 -t +3`
+`dsu l dd -f y -t -2`
 
-## Display the DSU entries for 1/2 to 1/5
-`$ dsu list dates --from 1/5 --to -3`
+### Display from 1/1 to 1/4 of the current year
 
-`$ dsu l dd -f 1/5 -t -3`
+`dsu list dates --from 1/1 --to +3`
 
-## Display the DSU entries for the last week
-`$ dsu list dates --from today --to -6`
+`dsu l dd -f 1/1 -t +3`
 
-`$ dsu l dd -f n -t -6`
+### Display from 1/2 to 1/5 of the current year
 
-## Display the DSU entries back 1 week from yesterday's date
-`$ dsu list dates --from -7 --to +6`
+`dsu list dates --from 1/5 --to -3`
 
-`$ dsu l dd -f -7 -t +6`
+`dsu l dd -f 1/5 -t -3`
 
-**NOTE:** **The above example is silly,** but it illustrates the fact that you can use relative mnemonics for both `--from` and `--to` options. While you *can* use relative mnemonics for both the `--from` and `--to` options, there is usually a more intuitive way.
+### Display back 1 week of entries starting from today
+ 
+`dsu list dates --from today --to -6`
 
-For example:
+`dsu l dd -f n -t -6`
 
-This can be accomplished MUCH easier by using the `yesterday` mnemonic. This will display the DSU entries back 1 week from yesterday's date.
+### Display back 1 week from yesterday's date
 
-`$ dsu list dates --from yesterday --to -6`
+`dsu list dates --from -7 --to +6`
 
-`$ dsu l dd -f y -t -6`
+`dsu l dd -f -7 -t +6`
+
+**The above example is silly,** but it illustrates the fact that you can use relative mnemonics for both `--from` and `--to` options. While you *can* use relative mnemonics for both the `--from` and `--to` options, there is usually a more intuitive way; for example:
+
+This can be accomplished MUCH easier by using the `yesterday` mnemonic. This will display the back 1 week from yesterday's date.
+
+`dsu list dates --from yesterday --to -6`
+
+`dsu l dd -f y -t -6`
+
+# More info on Dates, MNEMONICS and relative date MNEMONICS
+
+See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
