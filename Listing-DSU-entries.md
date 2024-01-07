@@ -77,6 +77,20 @@ This can be accomplished MUCH easier by using the `yesterday` mnemonic. This wil
 
 `dsu l dd -f y -t -6 # Equivalent to the above, only using shortcuts`
 
+### Nothing to display
+
+It there are no entries to display, `dsu` will display...
+
+<img width="588" alt="image" src="https://github.com/gangelo/dsu/assets/346917/94b9af98-c9f8-4d85-bc49-28446b2b58d4">
+
+### Displaying empty Entry Groups
+
+You can force `dsu` to display empty Entry Groups by using the `-a` | `--include-all`
+
+The below example would normally only display entry groups for 9/8/2023 and 9/11/2023 since they are the only entry groups with entries for the given range (9/8/2023 - 9/11/2023); however, using the `-a` | `--include-all` option forces display of the entry groups with no entries.
+
+<img width="934" alt="image" src="https://github.com/gangelo/dsu/assets/346917/c8a3c7d8-ebe1-4bcf-be78-16fbe98193b6">
+
 # More info on Dates, MNEMONICS and relative date MNEMONICS
 
 See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
