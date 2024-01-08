@@ -18,7 +18,10 @@ gem install dsu
 
 After installation (`gem install dsu`), the first thing you may want to do is run the `dsu` help.
 
-`$ dsu` or `$ dsu help`
+From your terminal...
+```
+dsu # or `dsu help`
+```
 
 <img width="830" alt="image" src="https://github.com/gangelo/dsu/assets/346917/310a7aed-3ba2-4804-bfea-2483f2dd935e">
 
