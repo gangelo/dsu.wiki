@@ -45,6 +45,6 @@ Adding a miscellaneous date, you can use the `--date` | `-d` option.
 
 `dsu a -d 12/31 "Attend New Years Coffee Meet & Greet"  # Equivalent to the above, assumes the current year`
 
-# More info on Dates, MNEMONICS and relative date MNEMONICS
+# See also
 
 See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
