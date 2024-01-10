@@ -93,6 +93,6 @@ Are you sure you want to delete all the entries for 2023-12-11 thru 2023-12-17 (
 Deleted 7 entry group(s).
 ```
 
-# More info on Dates, MNEMONICS and relative date MNEMONICS
+# See also
 
 See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
