@@ -5,7 +5,7 @@ You can display a list of available `dsu` themes.
 
 `dsu theme list`
 
-# Examples
+## Examples
 
 `dsu theme list`
 
