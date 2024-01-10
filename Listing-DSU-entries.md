@@ -91,6 +91,6 @@ The below example would normally only display entry groups for 9/8/2023 and 9/11
 
 <img width="934" alt="image" src="https://github.com/gangelo/dsu/assets/346917/c8a3c7d8-ebe1-4bcf-be78-16fbe98193b6">
 
-# More info on Dates, MNEMONICS and relative date MNEMONICS
+# See also
 
 See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
