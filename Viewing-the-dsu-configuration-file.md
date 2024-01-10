@@ -2,7 +2,7 @@ If you're wondering what your `dsu` configuration settings might be, you can vie
 
 `dsu config SUBCOMMAND`
 
-# Listing `dsu` configuration settings
+# Listing configuration settings
 
 ## Examples
 ```
