@@ -20,20 +20,28 @@ After installation (`gem install dsu`), the first thing you may want to do is ru
 
 From your terminal...
 ```
-dsu # or `dsu help`
+dsu help
 ```
 
-<img width="830" alt="image" src="https://github.com/gangelo/dsu/assets/346917/310a7aed-3ba2-4804-bfea-2483f2dd935e">
+```
+dsu # Equivalent to the above
+```
 
-# Display command help
+<img width="833" alt="image" src="https://github.com/gangelo/dsu/assets/346917/27cafdf8-18bb-486d-a994-4742fa8886eb">
+
+
+# Displaying command help
 
 Typing `dsu help <COMMAND>` where COMMAND is the name of any `dsu` command, will display the help for that command. For example:
 
 ```
-dsu help edit
+dsu help add
+```
+```
+dsu h a # Equivalent to the above, only using shorthand
 ```
 
-<img width="542" alt="image" src="https://github.com/gangelo/dsu/assets/346917/0e374e1e-2baf-4184-9296-f0f669bc880f">
+<img width="1166" alt="image" src="https://github.com/gangelo/dsu/assets/346917/3337a558-48f1-4b42-b7c5-ffd20f899c72">
 
 # Displaying subcommand help
 
