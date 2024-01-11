@@ -31,7 +31,7 @@ dsu h a # Equivalent to the above, only using shorthand
 
 <img width="1166" alt="image" src="https://github.com/gangelo/dsu/assets/346917/3337a558-48f1-4b42-b7c5-ffd20f899c72">
 
-# Displaying subcommand help
+# Displaying command subcommand help
 You can display help for any command _subcommand_.
 
 Some `dsu` commands have subsequent _subcommands_. `dsu` commands that display the **SUBCOMMAND** banner, have subsequent _subcommands_.
