@@ -1,6 +1,6 @@
 `dsu` provides _two_ methods of executing tasks: _commands_ and _subcommands_; commands and subcommands are virtually the same. The only difference is that _subcommands_ are grouped under a single _command_; in the end, this is simply a way to organize _commands_.  
 
-This subtle distinction is important to keep in mind when displaying `dsu` help, because help for [_commands_](#Displaying-command-help) vs. [_subcommands_]((#Displaying-command-subcommand-help)) are obtained differently. 
+This subtle distinction is important to keep in mind when displaying `dsu` help, because help for [_commands_](#Displaying-command-help) vs. [_subcommands_](#Displaying-command-subcommand-help) are obtained differently. 
 
 `dsu` has three levels of help. Each successive level provides the appropriate level of detail.
 
