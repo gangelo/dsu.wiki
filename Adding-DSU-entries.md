@@ -13,9 +13,9 @@ Adding a DSU entry for the current day (today), you can use the `-n`|`--today` o
 
 `dsu add --today "Pair with John on ticket IN-12345"`
 
-`dsu add -n "Pair with John on ticket IN-12345" # Equivalent to the above, only using shortcuts`
+`dsu a -n "Pair with John on ticket IN-12345" # Equivalent to the above, only using shortcuts`
 
-`dsu a "Pair with John on ticket IN-12345" # Equivalent to the above, '-n' and '--today' are optional for today`
+`dsu a "Pair with John on ticket IN-12345" # Equivalent to the above, '-n' and '--today' are optional and default to 'today'`
 
 # Yesterday
 Adding a DSU entry for yesterday's date, you can use the `-y`| `--yesterday` option.
