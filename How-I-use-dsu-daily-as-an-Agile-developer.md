@@ -120,15 +120,15 @@ dsu dates --from 12/15/2023 --to +6 # Equivalent to the preceding, only using sh
 
 ## Browse DSU entries for the current week, month or year
 ```
-dsu browse w # Equivalent to the preceding, only using shortcuts: `dsu b w`
+dsu browse week # Equivalent to the preceding, only using shortcuts: `dsu b w`
 ```
 
 ```
-dsu browse m # Equivalent to the preceding, only using shortcuts: `dsu b m`
+dsu browse month # Equivalent to the preceding, only using shortcuts: `dsu b m`
 ```
 
 ```
-dsu browse y # Equivalent to the preceding, only using shortcuts: `dsu b y
+dsu browse year # Equivalent to the preceding, only using shortcuts: `dsu b y
 ```
 
 # See also
