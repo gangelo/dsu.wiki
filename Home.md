@@ -17,7 +17,7 @@ gem install dsu
 # Quick start
 * After [installation](#Installation), you may want to start by adding a few _Daily Stand Up (DSU)_ entries for today. 
 * Visit the [Adding DSU entries](Adding-DSU-entries) wiki to learn now to add DSU entries.
-* Visit my [blog](https://genemangelojr.blogspot.com) as a _quick start_ guide to see [how I use dsu on a daily basis](https://genemangelojr.blogspot.com/2024/01/the-dsu-ruby-gem-workflow-how-to-use-it.html).
+* Visit the [How I use dsu daily as an Agile developer](How-I-use-dsu-daily-as-an-Agile-developer) wiki to see how _I_ use `dsu` on a daily basis.
 
 # Getting help
 
