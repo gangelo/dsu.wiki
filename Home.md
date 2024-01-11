@@ -44,9 +44,30 @@ dsu h a # Equivalent to the above, only using shorthand
 <img width="1166" alt="image" src="https://github.com/gangelo/dsu/assets/346917/3337a558-48f1-4b42-b7c5-ffd20f899c72">
 
 # Displaying subcommand help
+You can display help for any command _subcommand_.
 
-Typing `dsu <COMMAND> help <SUBCOMMAND>` where SUBCOMMAND is the name of any COMMAND SUBCOMMAND, will display the help for that command's subcommand. For example:
+Some `dsu` commands have subsequent _subcommands_. For example, `dsu` commands that display the **SUBCOMMAND** banner, have subsequent _subcommands_.
 
+<img width="725" alt="image" src="https://github.com/gangelo/dsu/assets/346917/2b38bf6e-960e-40a9-b226-5bf7af12814c">
+
+Typing `dsu <COMMAND> help <SUBCOMMAND>` where SUBCOMMAND is the name of any subcommand corresponding to _COMMAND_, will display the help for that subcommand.
+
+## Examples
+
+Here we see that the `dsu edit` command has _subcommands_.
+
+```
+dsu help
+```
+<img width="721" alt="image" src="https://github.com/gangelo/dsu/assets/346917/7708073e-dfc4-4f29-9b9e-2fbdae10c899">
+
+Here we see the _names_ of those subcommands (`date`, `today`, `tomorrow` and `yesterday`)
+```
+dsu help edit
+```
+<img width="545" alt="image" src="https://github.com/gangelo/dsu/assets/346917/40e25fb8-4760-486d-98dd-18a96f4aba57">
+
+You can display help for any of these _subcommands_. For example:
 ```
 dsu edit help date
 ```
