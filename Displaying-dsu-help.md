@@ -16,11 +16,11 @@ dsu # Equivalent to the above
 <img width="833" alt="image" src="https://github.com/gangelo/dsu/assets/346917/27cafdf8-18bb-486d-a994-4742fa8886eb">
 
 
-## Displaying command help
+# Displaying command help
 
 Typing `dsu help <COMMAND>` where COMMAND is the name of any `dsu` command, will display the help for that command.
 
-### Examples
+## Examples
 
 ```
 dsu help add
@@ -31,7 +31,7 @@ dsu h a # Equivalent to the above, only using shorthand
 
 <img width="1166" alt="image" src="https://github.com/gangelo/dsu/assets/346917/3337a558-48f1-4b42-b7c5-ffd20f899c72">
 
-## Displaying subcommand help
+# Displaying subcommand help
 You can display help for any command _subcommand_.
 
 Some `dsu` commands have subsequent _subcommands_. `dsu` commands that display the **SUBCOMMAND** banner, have subsequent _subcommands_.
@@ -40,7 +40,7 @@ Some `dsu` commands have subsequent _subcommands_. `dsu` commands that display t
 
 Typing `dsu <COMMAND> help <SUBCOMMAND>` where SUBCOMMAND is the name of any subcommand corresponding to _COMMAND_, will display the help for that subcommand.
 
-### Examples
+## Examples
 
 Here we see that the `dsu edit` command has _subcommands_.
 
