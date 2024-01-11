@@ -1,0 +1,134 @@
+This is typically how _I_ use `dsu` every day, as a software engineer practicing Agile.
+
+# In the morning... 
+
+View yesterday's DSU entries.
+```
+dsu list today # Equivalent to the preceding, only using shortcuts: `dsu l n` 
+```
+
+If necessary, make changes to yesterday's DSU entries.
+```
+dsu edit yesterday # Equivalent to the preceding, only using shortcuts: `dsu e y`
+```
+
+# Before Daily Standup (DSU)...
+
+Add to or edit today's DSU entries
+
+```
+dsu edit today # Equivalent to the preceding, only using shortcuts: `dsu e n`
+```
+
+```
+dsu add "Somethings I need to share at DSU today..." # Equivalent to the preceding, only using shortcuts: `dsu a`
+```
+
+NOTE: dsu edit SUBCOMMAND - If there are no DSU entries for today, dsu will search today - 1 (searching back at most today - 7) and copy the most recent DSU entries found, into the editor session, IF the dsu carry_over_entries_to_today configuration setting is 'true'.
+
+# Throughout the rest of the day...
+
+Add, edit or delete one or more entries using the editor.
+```
+dsu edit today # Equivalent to the preceding, only using shortcuts: `dsu e n`
+```
+
+```
+dsu edit yesterday # Equivalent to the preceding, only using shortcuts: `dsu e y`
+```
+
+```
+dsu edit tomorrow # Equivalent to the preceding, only using shortcuts: `dsu e y`
+```
+
+```
+dsu edit date 1/3 # Equivalent to the preceding, only using shortcuts: `dsu e d 1/3`, edits the date for the current year when yyyy is omitted
+```
+
+Add a single entry to today, yesterday, tomorrow or some arbitrary date
+```
+dsu add "Some entry description" # Equivalent to the preceding, only using shortcuts: `dsu a`, repeat as necessary
+```
+
+```
+dsu add --today "Some entry for yesterday" # Equivalent to the preceding, only using shortcuts: `dsu -n
+```
+
+```
+dsu add --yesterday "Some entry for yesterday" # Equivalent to the preceding, only using shortcuts: `dsu -y`
+```
+
+```
+dsu add --tomorrow "Some entry for tomorrow" # Equivalent to the preceding, only using shortcuts: `dsu -t`
+```
+
+```
+dsu add --date "Some entry for 1/3/2023" # Equivalent to the preceding, only using shortcuts: `dsu -d`
+```
+
+List entries for today, yesterday, tomorrow or some arbitrary date range
+```
+dsu list today # Equivalent to the preceding, only using shortcuts: `dsu l n`
+```
+
+```
+dsu list yesterday # Equivalent to the preceding, only using shortcuts: `dsu l y`
+```
+
+```
+dsu list tomorrow # or Equivalent to the preceding, only using shortcuts: `dsu l t
+```
+
+Lists one week of DSU entries back from today's date (see ⚓ below)
+```
+dsu list dates --from today --to -6 # Equivalent to the preceding, only using shortcuts: `dsu l dd -f n -t -6
+```
+
+Lists DSU entries within a date range
+```
+dsu list dates --from 12/1/2023 --to 1/3 # Equivalent to the preceding, only using shortcuts: `dsu l dd -f 12/1/2023 -t 1/3`
+```
+
+Bulk delete entries for today, yesterday, tomorrow, a particular date or arbitrary date range
+```
+dsu delete today # Equivalent to the preceding, only using shortcuts: `dsu d n`
+```
+
+```
+dsu delete yesterday # Equivalent to the preceding, only using shortcuts: `dsu d y`
+```
+
+```
+dsu delete tomorrow # Equivalent to the preceding, only using shortcuts: `dsu d t`
+```
+
+```
+dsu date 1/3/2024 # Equivalent to the preceding, only using shortcuts: `dsu d d`
+```
+
+Deletes one week of DSU entries back from today (see ⚓ below)
+```
+dsu dates --from today --to -6 # Equivalent to the preceding, only using shortcuts: `dsu dd -f n -t -6`
+```
+
+Deletes one week of DSU entries from 12/15/2023 forward
+```
+dsu dates --from 12/15/2023 --to +6 # Equivalent to the preceding, only using shortcuts: `dsu dd -f 12/15/2023 -t +6`
+```
+
+Browse DSU entries for the current week, month and year
+```
+dsu browse w # Equivalent to the preceding, only using shortcuts: `dsu b w`
+```
+
+```
+dsu browse m # Equivalent to the preceding, only using shortcuts: `dsu b m`
+```
+
+```
+dsu browse y # Equivalent to the preceding, only using shortcuts: `dsu b y
+```
+
+# See also
+
+See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
