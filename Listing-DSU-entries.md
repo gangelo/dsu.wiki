@@ -58,7 +58,7 @@ See [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative
 `dsu l dd -f 1/5 -t -3 # Equivalent to the above, only using shortcuts`
 
 ### Display back 1 week of entries starting from today
- 
+
 `dsu list dates --from today --to -6`
 
 `dsu l dd -f n -t -6 # Equivalent to the above, only using shortcuts`
@@ -93,4 +93,4 @@ The below example would normally only display entry groups for 9/8/2023 and 9/11
 
 # See also
 
-See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
+See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) wiki for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.

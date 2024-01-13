@@ -47,4 +47,4 @@ Adding a miscellaneous date, you can use the `--date` | `-d` option.
 
 # See also
 
-See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) page for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
+See the [Dates, MNEMONICS and relative date MNEMONICS](Dates,-MNEMONICS-and-relative-date-MNEMONICS) wiki for more information on acceptable DATE formats used by `dsu`, MNEMONICS and relative date MNEMONICS.
