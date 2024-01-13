@@ -28,6 +28,9 @@ dsu e y # Equivalent to the above, only using shortcuts
 ```
 dsu add "Somethings I need to share at DSU today..." 
 ```
+```
+dsu a "Somethings I need to share at DSU today..." # Equivalent to the above, only using shortcuts
+```
 
 ## Edit today's DSU entries
 
@@ -36,6 +39,9 @@ dsu add "Somethings I need to share at DSU today..."
 ```
 dsu edit today
 ```
+```
+dsu e n # Equivalent to the above, only using shortcuts
+```
 
 # Throughout the rest of the day
 
@@ -43,56 +49,103 @@ dsu edit today
 ```
 dsu edit today
 ```
+```
+dsu e n # Equivalent to the above, only using shortcuts
+```
 
 ```
 dsu edit yesterday 
+```
+```
+dsu e y # Equivalent to the above, only using shortcuts
 ```
 
 ```
 dsu edit tomorrow 
 ```
+```
+dsu e t # Equivalent to the above, only using shortcuts
+```
 
 ```
-dsu edit date 1/3 # Equivalent to the preceding, only using shortcuts: `dsu e d 1/3`, edits the date for the current year when yyyy is omitted
+dsu edit date 1/3 # Edits the date for the current year when yyyy is omitted
 ```
+```
+dsu e d 1/3 # Equivalent to the above, only using shortcuts
+```
+
 
 ## Add a single entry to today, yesterday, tomorrow or some arbitrary date
+### Today
 ```
-dsu add "Some entry description"
+dsu add "Some entry for today" # Added to "today" by default, when no options are provided
+```
+```
+dsu a "Some entry for today" # Equivalent to the above, only using shortcuts
+```
+```
+dsu add --today "Some entry for today"
+```
+```
+dsu a -n "Some entry for today" # Equivalent to the above, only using shortcuts
 ```
 
-```
-dsu add --today "Some entry for yesterday" 
-```
-
+### Yesterday
 ```
 dsu add --yesterday "Some entry for yesterday" 
 ```
+```
+dsu a -y "Some entry for yesterday" # Equivalent to the above, only using shortcuts
+```
 
+### Tomorrow
 ```
 dsu add --tomorrow "Some entry for tomorrow" 
 ```
-
 ```
-dsu add --date "Some entry for 1/3/2023" 
+dsu a -t "Some entry for tomorrow" # Equivalent to the above, only using shortcuts
+```
+
+### Arbitrary date
+```
+dsu add --date 1/3/2023 "Some entry for 1/3/2023" 
+```
+```
+dsu a -d 1/3/2023 "Some entry for 1/3/2023" 
 ```
 
 ## List entries for today, yesterday, tomorrow or some arbitrary date range
+### Today
 ```
 dsu list today 
 ```
+```
+dsu l n # Equivalent to the above, only using shortcuts 
+```
 
+### Yesterday
 ```
 dsu list yesterday 
 ```
+```
+dsu l y # Equivalent to the above, only using shortcuts 
+```
 
+### Tomorrow
 ```
 dsu list tomorrow 
 ```
+```
+dsu l t # Equivalent to the above, only using shortcuts 
+```
 
+### Arbitrary date range
 This lists one weeks worth of DSU entries (backwards) from today's date, see [See also](#See-also).
 ```
-dsu list dates --from today --to -6 # Equivalent to the preceding, only using shortcuts: `dsu l dd -f n -t -6
+dsu list dates --from today --to -6 
+```
+```
+dsu l dd -f n -t -6 # Equivalent to the above, only using shortcuts
 ```
 
 This lists DSU entries within a given date range.
@@ -104,6 +157,7 @@ dsu l dd -f 12/1/2023 -t 1/3 # Equivalent to the above, only using shortcuts
 ```
 
 ## Bulk delete entries for today, yesterday, tomorrow, a particular date, or arbitrary date range
+### Today
 ```
 dsu delete today
 ```
@@ -111,6 +165,7 @@ dsu delete today
 dsu d n # Equivalent to the above, only using shortcuts
 ```
 
+### Yesterday
 ```
 dsu delete yesterday
 ```
@@ -118,13 +173,14 @@ dsu delete yesterday
 dsu d y # Equivalent to the above, only using shortcuts
 ```
 
+### Tomorrow
 ```
 dsu delete tomorrow 
 ```
 ```
 dsu d t # Equivalent to the above, only using shortcuts
 ```
-
+### Arbitrary date range
 ```
 dsu delete date 1/3/2024 
 ```
@@ -149,6 +205,7 @@ dsu d dd -f 12/15/2023 -t +6 # Equivalent to the above, only using shortcuts
 ```
 
 ## Browse DSU entries for the current week, month or year
+### Week
 ```
 dsu browse week
 ```
@@ -156,6 +213,7 @@ dsu browse week
 dsu b w # Equivalent to the above, only using shortcuts
 ```
 
+### Month
 ```
 dsu browse month 
 ```
@@ -163,6 +221,7 @@ dsu browse month
 dsu b m # Equivalent to the above, only using shortcuts
 ```
 
+### Year
 ```
 dsu browse year 
 ```
