@@ -1,5 +1,7 @@
 # `dsu`
 
+As featured on [RubyWeekly](https://rubyweekly.com/issues/687)
+
 `dsu` is a [ruby gem](https://rubygems.org/gems/dsu) that enables anyone practicing [Agile methodology](https://www.agilealliance.org/agile101/) to record, keep track of and manage their [daily standup (DSU)](https://www.agilealliance.org/glossary/daily-meeting/) activities.
 
 - `dsu` uses _no_ network connections whatsoever.
@@ -8,6 +10,8 @@
 - `dsu` versioning follows the [semantic versioning standard](https://semver.org/) (MAJOR.MINOR.PATCH).
   - See the [CHANGELOG.md](https://github.com/gangelo/dsu/blob/main/CHANGELOG.md) before upgrading to a MAJOR `dsu` version.
   - See the [Exporting DSU entries](https://github.com/gangelo/dsu/wiki/Exporting-DSU-entries) wiki on how to export (backup) your data.
+
+<img width="881" alt="image" src="https://github.com/gangelo/dsu/assets/346917/4ce55657-6b9a-4da9-8448-0a8d19ecbd7a">
 
 # Installation
 ```
