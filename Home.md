@@ -1,6 +1,6 @@
 # `dsu`
 
-As featured on [RubyWeekly](https://rubyweekly.com/issues/687)
+As featured in [RubyWeekly](https://rubyweekly.com/issues/687)
 
 `dsu` is a [ruby gem](https://rubygems.org/gems/dsu) that enables anyone practicing [Agile methodology](https://www.agilealliance.org/agile101/) to record, keep track of and manage their [daily standup (DSU)](https://www.agilealliance.org/glossary/daily-meeting/) activities.
 
