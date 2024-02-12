@@ -1,0 +1,1 @@
+A `dsu` _Project_ is a way of grouping DSU entries together. All DSU entries belong to a _Project_. Consequently, _projects_ allow you manage DSU entries to be shared across multiple teams.
