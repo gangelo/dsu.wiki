@@ -9,6 +9,27 @@ When you install `dsu` **3.0.0**, any entries you may have had prior, are added 
 # Creating a project
 You can create `dsu` "projects" to manage DSU entries. Typically you would want to use `dsu` projects to segregate your DSU entries to be shared with different agile teams.
 
+```
+dsu project create PROJECT_NAME [PROJECT_DESCRIPTION]
+```
+
+## Examples
+```
+dsu project create "GSA" "General Services Administration"
+```
+```
+dsu p c "GSA" "General Services Administration" # Equivalent to the above, only using shortcuts
+```
+
+_PROJECT_DESCRIPTION_ is optional. If omitted, a project description of "<PROJECT_NAME> project" is used, where _PROJECT_NAME_ is the name of the project entered.
+```
+dsu project create "DHS"
+```
+```
+dsu p c "DHS"
+```
+<img width="740" alt="image" src="https://github.com/gangelo/dsu/assets/346917/928450ea-792b-4118-b975-6d08174f506f">
+
 # Deleting a project
 
 # Listing projects
