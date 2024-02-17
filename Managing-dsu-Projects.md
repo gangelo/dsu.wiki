@@ -4,3 +4,4 @@ A `dsu` _Project_ is a way of grouping DSU entries together. All DSU entries bel
 
 # The _default_ project
 
+TODO: We'll have documentation updated shortly. In the meantime, you can use the command-line help `dsu help project`.
