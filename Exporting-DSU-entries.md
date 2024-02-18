@@ -1,3 +1,5 @@
+**Updates for `dsu` 3.0.0 coming soon**
+
 `dsu` provides the means to export its data into a `csv` file for convenience.
 
 If you want to use a `csv` file, you can export `dsu` entries to a `csv` file by using any of the following commands:
