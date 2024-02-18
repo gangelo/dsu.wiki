@@ -43,3 +43,8 @@ Default: `false`
 
 ## theme_name
 Valid values are any valid theme name listed as a result of running `dsu theme list`.
+
+## default_project
+Designates the default project. It is only recommended that you change this value through the `dsu` UI (see [Managing dsu Projects, Designating the default project](Managing-dsu-Projects#designating-the-default-project))
+
+Default: "default"
