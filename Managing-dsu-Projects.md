@@ -36,13 +36,39 @@ dsu p c "DHS Global"
 
 
 # Using a project
-DSU _entries_ are added to the _"current"_ `dsu` project. In order to designate a particular project to be the "current" project, you must first issue the `dsu project use` command against that project.
+DSU _entries_ are added to the _"current"_ `dsu` project. In order to designate a particular project to be the "current" project, you must first issue the `dsu project use` command against that project. You can set the current project by _PROJECT_NAME_ or _PROJECT_NUMBER_. If _PROJECT_NAME_ is used, the project having that name will become the current project. If _PROJECT_NUMBER_ is used, the project equating to the nth project in the list of projects will become the current project (see [Listing projects](#listing-projects)). You can also designate a project to be the "default" project by using the `--default` option.
 ```
 dsu project use [OPTIONS] [PROJECT_NAME|PROJECT_NUMBER]
 ```
 ```
 dsu p u [OPTIONS] [PROJECT_NAME|PROJECT_NUMBER] # Equivalent to the above, only using shortcuts
 ```
+
+## Examples
+```
+dsu project use "DHS Global"
+```
+```
+dsu p u "DHS Global" # Equivalent to the above, only using shortcuts
+```
+
+The below commands will accomplish the same as the above commands, only using _PROJECT_NUMBER_.
+```
+dsu project use 2
+```
+```
+dsu p u 2 # Equivalent to the above, only using shortcuts
+```
+
+### Before
+<img width="743" alt="Screen Shot 2024-02-17 at 8 34 38 PM" src="https://github.com/gangelo/dsu/assets/346917/8a6f88e5-8147-4bbc-b5ca-2b3bada341fa">
+
+### After
+<img width="741" alt="Screen Shot 2024-02-17 at 8 30 47 PM" src="https://github.com/gangelo/dsu/assets/346917/51c1d885-27a6-4e7d-aea5-4d28a9f6da38">
+
+
+## Designating the default project
+You can also designate a project to be the "default" project by using the `--default` option.
 
 # Deleting a project
 You can delete `dsu` "projects" if you don't need them anymore. Deleting a `dsu` project _permanently removes the project and all DSU entries associated with the project_, so be sure you want to do this. Projects can be deleted using the _PROJECT_NAME_ or _PROJECT_NUMBER_. If _PROJECT_NAME_ is used, the project will be deleted. If _PROJECT_NUMBER_ is used, the project equating to the nth project in the list of projects will be deleted (see [Listing projects](#listing-projects)).
