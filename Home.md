@@ -11,7 +11,7 @@ As featured in [RubyWeekly](https://rubyweekly.com/issues/687)
   - See the [CHANGELOG.md](https://github.com/gangelo/dsu/blob/main/CHANGELOG.md) before upgrading to a MAJOR `dsu` version.
   - See the [Exporting DSU entries](https://github.com/gangelo/dsu/wiki/Exporting-DSU-entries) wiki on how to export (backup) your data.
 
-<img width="881" alt="image" src="https://github.com/gangelo/dsu/assets/346917/4ce55657-6b9a-4da9-8448-0a8d19ecbd7a">
+<img width="1159" alt="image" src="https://github.com/gangelo/dsu/assets/346917/4a7a4cec-75b5-402b-8c80-460070be4b4a">
 
 # Installation
 ```
