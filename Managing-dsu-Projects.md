@@ -36,7 +36,7 @@ dsu p c "DHS Global"
 
 
 # Using a project
-DSU _entries_ are added to the _"current"_ `dsu` project. In order to designate a project to be the "current" project, you must first issue the `dsu project use` command against the project.
+DSU _entries_ are added to the _"current"_ `dsu` project. In order to designate a particular project to be the "current" project, you must first issue the `dsu project use` command against that project.
 ```
 dsu project use [OPTIONS] [PROJECT_NAME|PROJECT_NUMBER]
 ```
