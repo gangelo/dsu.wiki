@@ -64,7 +64,7 @@ dsu p d 2 # Equivalent to the above, only using shortcuts
 
 
 # Listing projects
-You can display a list of `dsu` projects at any time using the `dsu project list` command. This command will also highlight the _default_ project and the _current_ project.
+You can display a list of `dsu` projects at any time using the `dsu project list` command. This command will also highlight the _default_ and _current_ projects.
 
 ## Examples
 ```
@@ -73,6 +73,8 @@ dsu project list
 ```
 dsu p l # Equivalent to the above, only using shortcuts
 ```
+<img width="747" alt="Screen Shot 2024-02-17 at 7 29 40 PM" src="https://github.com/gangelo/dsu/assets/346917/57ef86c5-67ce-4991-93d1-66d02a13f08a">
+
 
 # Renaming a project
 
