@@ -61,14 +61,29 @@ dsu p u 2 # Equivalent to the above, only using shortcuts
 ```
 
 ### Before
+<img width="743" alt="Screen Shot 2024-02-17 at 8 34 38 PM" src="https://github.com/gangelo/dsu/assets/346917/b8af4c9d-b938-4975-acf3-c3296ae91ef5">
+
+### After
+<img width="740" alt="Screen Shot 2024-02-17 at 8 42 24 PM" src="https://github.com/gangelo/dsu/assets/346917/4f0bb686-168e-422d-a818-e75d7f78ec6b">
+
+
+## Designating the default project
+You can also designate a project to be the "default" project by using the `--default` option.
+
+## Examples
+```
+dsu project use --default "DHS Global"
+```
+```
+dsu p u -d "DHS Global" # Equivalent to the above, only using shortcuts
+```
+
+### Before
 <img width="743" alt="Screen Shot 2024-02-17 at 8 34 38 PM" src="https://github.com/gangelo/dsu/assets/346917/8a6f88e5-8147-4bbc-b5ca-2b3bada341fa">
 
 ### After
 <img width="741" alt="Screen Shot 2024-02-17 at 8 30 47 PM" src="https://github.com/gangelo/dsu/assets/346917/51c1d885-27a6-4e7d-aea5-4d28a9f6da38">
 
-
-## Designating the default project
-You can also designate a project to be the "default" project by using the `--default` option.
 
 # Deleting a project
 You can delete `dsu` "projects" if you don't need them anymore. Deleting a `dsu` project _permanently removes the project and all DSU entries associated with the project_, so be sure you want to do this. Projects can be deleted using the _PROJECT_NAME_ or _PROJECT_NUMBER_. If _PROJECT_NAME_ is used, the project will be deleted. If _PROJECT_NUMBER_ is used, the project equating to the nth project in the list of projects will be deleted (see [Listing projects](#listing-projects)).
