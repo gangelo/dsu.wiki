@@ -77,5 +77,35 @@ dsu p l # Equivalent to the above, only using shortcuts
 
 
 # Renaming a project
+You can rename a project at any time using the `dsu project rename` command.
+```
+dsu project rename PROJECT_NAME|PROJECT_NUMBER NEW_PROJECT_NAME [NEW_PROJECT_DESCRIPTION]
+```
+```
+dsu p r PROJECT_NAME|PROJECT_NUMBER NEW_PROJECT_NAME [NEW_PROJECT_DESCRIPTION] # Equivalent to the above, only using shortcuts
+```
+
+## Examples
+```
+dsu project rename "DHS Global" "New Name" "New Description"
+```
+```
+dsu p r "DHS Global" "New Name" "New Description" # Equivalent to the above, only using shortcuts
+```
+
+The following command will accomplish the same as the above, only using _PROJECT_NUMBER_.
+```
+dsu project rename 2 "New Name" "New Description"
+```
+```
+dsu p r 2 "New Name" "New Description" # Equivalent to the above, only using shortcuts
+```
+### Before
+<img width="754" alt="Screen Shot 2024-02-17 at 7 09 07 PM" src="https://github.com/gangelo/dsu/assets/346917/12827105-ae12-4792-817e-55dd38b1fcba">
+
+### After
+<img width="747" alt="Screen Shot 2024-02-17 at 7 49 59 PM" src="https://github.com/gangelo/dsu/assets/346917/e1521a6f-e3cd-49c3-ac54-183dce0590cc">
+
+**NOTE:** The `dsu project list` command sorts projects _ascending_ by project name; consequently, _New Name_ project is now #3 on the projects list.
 
 # Using a project
