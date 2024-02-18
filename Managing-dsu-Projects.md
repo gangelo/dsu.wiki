@@ -4,7 +4,7 @@ A `dsu` _Project_ is a way of grouping DSU entries together. All DSU entries bel
 
 # The _default_ project
 
-When you install `dsu` **3.0.0**, any entries you may have had prior, are added to the `dsu` _default_ project. The default `dsu` project (named _default_), can be renamed to something more meaningful (see [Renaming a project](#renaming-a-project)).
+When you install `dsu` **3.0.0**, any entries you may have had prior, are added to the `dsu` _default_ project. The default `dsu` project (named _"default"_), can be renamed to something more meaningful (see [Renaming a project](#renaming-a-project)).
 
 
 # Creating a project
@@ -34,6 +34,15 @@ dsu p c "DHS Global"
 ```
 <img width="740" alt="image" src="https://github.com/gangelo/dsu/assets/346917/928450ea-792b-4118-b975-6d08174f506f">
 
+
+# Using a project
+DSU _entries_ are added to the _"current"_ `dsu` project. In order to designate a project to be the "current" project, you must first issue the `dsu project use` command against the project.
+```
+dsu project use [OPTIONS] [PROJECT_NAME|PROJECT_NUMBER]
+```
+```
+dsu p u [OPTIONS] [PROJECT_NAME|PROJECT_NUMBER] # Equivalent to the above, only using shortcuts
+```
 
 # Deleting a project
 You can delete `dsu` "projects" if you don't need them anymore. Deleting a `dsu` project _permanently removes the project and all DSU entries associated with the project_, so be sure you want to do this. Projects can be deleted using the _PROJECT_NAME_ or _PROJECT_NUMBER_. If _PROJECT_NAME_ is used, the project will be deleted. If _PROJECT_NUMBER_ is used, the project equating to the nth project in the list of projects will be deleted (see [Listing projects](#listing-projects)).
@@ -107,5 +116,3 @@ dsu p r 2 "New Name" "New Description" # Equivalent to the above, only using sho
 <img width="747" alt="Screen Shot 2024-02-17 at 7 49 59 PM" src="https://github.com/gangelo/dsu/assets/346917/e1521a6f-e3cd-49c3-ac54-183dce0590cc">
 
 **NOTE:** The `dsu project list` command sorts projects _ascending_ by project name; consequently, _New Name_ project is now #3 on the projects list.
-
-# Using a project
