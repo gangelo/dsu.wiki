@@ -68,7 +68,7 @@ dsu p u 2 # Equivalent to the above, only using shortcuts
 
 
 ## Designating the default project
-You can also designate a project to be the "default" project by using the `--default` option. The advantage of designating a project to be the "default" project, is that certain `dsu` commands can be issued without designating a _PROJECT_NAME_ or _PROJECT_NUMBER_, in which case, the _default_ project will be used. For example, [dsu project delete](#deleting-a-project), [dsu project rename](#renaming-a-project) and [dsu project use](#using-a-project).
+You can also designate a project to be the "default" project by using the `--default` option. The advantage of designating a project to be the "default" project, is that certain `dsu` commands can be issued without designating a _PROJECT_NAME_ or _PROJECT_NUMBER_, in which case, the _default_ project will be used. For example, [`dsu project delete`](#deleting-a-project), [`dsu project rename`](#renaming-a-project) and [`dsu project use`](#using-a-project).
 
 ## Examples
 ```
