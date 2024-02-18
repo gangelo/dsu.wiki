@@ -14,7 +14,7 @@ Running the following command in your terminal will display the `dsu` configurat
 ```
 dsu config info #=>
 ```
-<img width="362" alt="image" src="https://github.com/gangelo/dsu/assets/346917/a047be37-3762-4b47-8bed-ace7446c67a6">
+<img width="371" alt="Screen Shot 2024-02-17 at 9 23 31 PM" src="https://github.com/gangelo/dsu/assets/346917/f2ca2f01-f52d-452f-84f4-006502687a62">
 
 ## version
 _DO NOT_ edit this value. This value coincides with the `dsu` migration version and should not be edited.
