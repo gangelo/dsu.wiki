@@ -1,3 +1,5 @@
+**Updates for `dsu` 3.0.0 coming soon**
+
 Adding DSU entry using this command will _add_ the DSU entry for the given day or date, and then _display_ the DSU entries for that day or date.
 
 `dsu add [OPTIONS] DESCRIPTION`
