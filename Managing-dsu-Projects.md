@@ -36,7 +36,7 @@ dsu p c "DHS Global"
 
 
 # Deleting a project
-You can delete `dsu` "projects" if you don't need them anymore. Deleting a `dsu` project permanently removes the project and all DSU _entries_ associated with the project. Projects can be deleted using the _PROJECT_NAME_ or _PROJECT_NUMBER_. If _PROJECT_NAME_ is used, the project will be deleted. If _PROJECT_NUMBER_ is used, the project equating to the nth project in the list of projects will be deleted (see [Listing projects](#listing-projects)).
+You can delete `dsu` "projects" if you don't need them anymore. Deleting a `dsu` project _permanently removes the project and all DSU entries associated with the project_, so be sure you want to do this. Projects can be deleted using the _PROJECT_NAME_ or _PROJECT_NUMBER_. If _PROJECT_NAME_ is used, the project will be deleted. If _PROJECT_NUMBER_ is used, the project equating to the nth project in the list of projects will be deleted (see [Listing projects](#listing-projects)).
 
 ```
 dsu project delete [PROJECT_NAME|PROJECT_NUMBER]
@@ -47,8 +47,20 @@ dsu p d [PROJECT_NAME|PROJECT_NUMBER] # Equivalent to the above, only using shor
 
 ## Examples
 ```
-dsu project create "GSA" "General Services Administration"
+dsu project delete "GSA"
 ```
+```
+dsu p d "GSA" # Equivalent to the above, only using shortcuts
+```
+
+The below command deletes the project equating to the 2nd project in the projects list (see [Listing projects](#listing-projects)). Consequently, the "DHS Global" project would be deleted.
+```
+dsu project delete 2
+```
+```
+dsu p d 2 # Equivalent to the above, only using shortcuts
+```
+<img width="754" alt="Screen Shot 2024-02-17 at 7 09 07 PM" src="https://github.com/gangelo/dsu/assets/346917/e02100af-fa39-4aa7-84cf-53b3801653da">
 
 
 # Listing projects
