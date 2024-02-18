@@ -61,7 +61,7 @@ dsu p u 2 # Equivalent to the above, only using shortcuts
 ```
 
 ### Before
-<img width="743" alt="Screen Shot 2024-02-17 at 8 34 38 PM" src="https://github.com/gangelo/dsu/assets/346917/b8af4c9d-b938-4975-acf3-c3296ae91ef5">
+<img width="743" alt="Screen Shot 2024-02-17 at 8 34 38 PM" src="https://github.com/gangelo/dsu/assets/346917/b704fd8b-61bf-4b7d-958f-d8ae6193df40">
 
 ### After
 <img width="740" alt="Screen Shot 2024-02-17 at 8 42 24 PM" src="https://github.com/gangelo/dsu/assets/346917/4f0bb686-168e-422d-a818-e75d7f78ec6b">
@@ -79,7 +79,7 @@ dsu p u -d "DHS Global" # Equivalent to the above, only using shortcuts
 ```
 
 ### Before
-<img width="743" alt="Screen Shot 2024-02-17 at 8 34 38 PM" src="https://github.com/gangelo/dsu/assets/346917/8a6f88e5-8147-4bbc-b5ca-2b3bada341fa">
+<img width="743" alt="Screen Shot 2024-02-17 at 8 34 38 PM" src="https://github.com/gangelo/dsu/assets/346917/69f6e88b-d86b-4216-b0c7-31b1cc395ae5">
 
 ### After
 <img width="741" alt="Screen Shot 2024-02-17 at 8 30 47 PM" src="https://github.com/gangelo/dsu/assets/346917/51c1d885-27a6-4e7d-aea5-4d28a9f6da38">
