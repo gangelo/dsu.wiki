@@ -4,7 +4,7 @@ A `dsu` _Project_ is a way of grouping DSU entries together. All DSU entries bel
 
 # The _default_ project
 
-When you install `dsu` **3.0.0**, any entries you may have had prior, are added to the `dsu` _default_ project. The `dsu` default project can be renamed to something more meaningful (see `dsu project help rename`).
+When you install `dsu` **3.0.0**, any entries you may have had prior, are added to the `dsu` _default_ project. The default `dsu` project (named _default_), can be renamed to something more meaningful (see [Renaming a project](#renaming-a-project)).
 
 
 # Creating a project
