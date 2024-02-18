@@ -77,7 +77,7 @@ dsu p l # Equivalent to the above, only using shortcuts
 
 
 # Renaming a project
-You can rename a project at any time using the `dsu project rename` command.
+You can rename a project at any time using the `dsu project rename` command. Projects can be renamed by _PROJECT_NAME_ or _PROJECT_NUMBER_. If _PROJECT_NUMBER_ is used, the project equating to the nth project in the list of projects will be renamed (see [Listing projects](#listing-projects))
 ```
 dsu project rename PROJECT_NAME|PROJECT_NUMBER NEW_PROJECT_NAME [NEW_PROJECT_DESCRIPTION]
 ```
