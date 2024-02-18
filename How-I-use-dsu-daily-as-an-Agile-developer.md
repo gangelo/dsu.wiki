@@ -1,6 +1,20 @@
-This is typically how _I_ use `dsu` every day, as a software engineer practicing Agile.
+As of `dsu` **3.0.0**, this is typically how _I_ use `dsu` every day, as a software engineer practicing Agile.
 
 # In the morning
+
+## Select the `dsu` project I want to work with 
+
+Typically, I start off working with my "default" project; consequently, the below commands do not need to specify _PROJECT_NAME_ or _PROJECT_NUMBER_.
+
+```
+dsu project use
+```
+```
+dsu p u # Equivalent to the above, only using shortcuts
+```
+<img width="391" alt="image" src="https://github.com/gangelo/dsu/assets/346917/ad5dc268-9d08-4a73-8f78-844adee69883">
+
+**NOTE:** see [Managing dsu Projects, Using a project](Managing-dsu-Projects#using-a-project) and [Managing dsu Projects, Designating the default project](Managing-dsu-Projects#designating-the-default-project) for more information on working with `dsu` projects.
 
 ## View yesterday's DSU entries
 **NOTE:** The `dsu list` command, when displaying Daily Stand-up (DSU) entries for a particular day or date, will display the DSU entries for the given day or date, as well as the DSU entries for the _previous day_, relative to the given day or date. For more information, see [Listing DSU entries](#See-also).
