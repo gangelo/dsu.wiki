@@ -1,3 +1,5 @@
+**Updates for `dsu` 3.0.0 coming soon**
+
 `dsu` provides a means to import entry group entry data from a previously exported `csv` file (see [Exporting DSU Entries](exporting-dsu-entries)).
 
 If you want to import a previously exported `csv` file, you can import `dsu` entries from a `csv` file by using any of the following commands:
