@@ -53,7 +53,7 @@ dsu project delete "GSA"
 dsu p d "GSA" # Equivalent to the above, only using shortcuts
 ```
 
-The below command deletes the project equating to the 2nd project in the projects list (see [Listing projects](#listing-projects)). Consequently, the "DHS Global" project would be deleted.
+The below command deletes the project equating to the 2nd project in the projects list (see [Listing projects](#listing-projects)). Consequently, the **"DHS Global"** project would be deleted.
 ```
 dsu project delete 2
 ```
@@ -64,6 +64,15 @@ dsu p d 2 # Equivalent to the above, only using shortcuts
 
 
 # Listing projects
+You can display a list of `dsu` projects at any time using the `dsu project list` command. This command will also highlight the _default_ project and the _current_ project.
+
+## Examples
+```
+dsu project list
+```
+```
+dsu p l # Equivalent to the above, only using shortcuts
+```
 
 # Renaming a project
 
