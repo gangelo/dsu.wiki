@@ -27,7 +27,7 @@ The following displays the entries for "Today", where `Time.now == '2023-05-06 0
 
 The following displays the entries for September 11, 2023 (which happens to be a Monday).
 
-`dsu list date 11/9/2023`
+`dsu list date 9/11/2023`
 
 `dsu l d 9/11/2023 # Equivalent to the above, only using shortcuts`
 
